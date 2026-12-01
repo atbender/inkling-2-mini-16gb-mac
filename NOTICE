@@ -1,0 +1,20 @@
+Inkling 2 Mini on a 16 GB M1 Mac
+Copyright 2026 atbender
+
+This repository contains the SSD-backed text runner, BF16 conversion,
+Metal expert projection, regression checks, benchmarks and measured replay.
+The model and third-party packages are downloaded separately.
+
+Inkling 2 Mini model and checkpoint: the Inkling team.
+https://huggingface.co/thinkingmachines/Inkling-2-Mini
+
+MLX and reference Metal GEMV: Apple and the MLX contributors.
+https://github.com/ml-explore/mlx
+
+MLX-VLM model implementation: the MLX-VLM contributors, including
+Prince Canuma (Inkling support) and Lucas Newman (Mini port and grouped GEMV).
+https://github.com/Neywa-Labs/mlx-vlm
+
+Tokenizer implementation: Hugging Face Transformers contributors.
+Independent BF16 reference conversion: agentmessier.
+Additional research and project links appear in README.md.
