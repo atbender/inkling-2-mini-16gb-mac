@@ -2,8 +2,9 @@ Inkling 2 Mini on a 16 GB M1 Mac
 Copyright 2026 atbender
 
 This repository contains the SSD-backed text runner, BF16 conversion,
-Metal expert projection, regression checks, benchmarks and measured replay.
-The model and third-party packages are downloaded separately.
+Metal expert projection, 1-bit vocabulary screen, regression checks,
+benchmarks and measured replay. The model and third-party packages are
+downloaded separately.
 
 Inkling 2 Mini model and checkpoint: the Inkling team.
 https://huggingface.co/thinkingmachines/Inkling-2-Mini
@@ -17,4 +18,8 @@ https://github.com/Neywa-Labs/mlx-vlm
 
 Tokenizer implementation: Hugging Face Transformers contributors.
 Independent BF16 reference conversion: agentmessier.
+v2 hill-climb methodology: 0xSero / Sybil Solutions (inference-optimisation-skill).
+https://github.com/sybil-solutions/inference-optimisation-skill
+LM head screening concept: Ignas (ignoxx / llama.cpp-m1-max).
+https://github.com/ignoxx/llama.cpp-m1-max
 Additional research and project links appear in README.md.
